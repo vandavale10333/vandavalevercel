@@ -1,0 +1,12 @@
+--extra-index-url https://d33sy5i8bnduwe.cloudfront.net/simple/
+fastapi==0.110.1
+uvicorn==0.25.0
+motor==3.3.1
+pydantic==2.13.4
+email-validator==2.3.0
+python-dotenv==1.2.2
+resend==2.32.2
+reportlab==5.0.0
+emergentintegrations==0.2.0
+python-multipart==0.0.9
+requests==2.32.5
